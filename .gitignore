@@ -1,0 +1,26 @@
+# Simulator and waveform outputs
+*.vcd
+*.wlf
+*.fst
+*.ghw
+*.jou
+*.log
+*.pb
+transcript
+work/
+xsim.dir/
+
+# Vivado generated project/build files
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+.vscode/
